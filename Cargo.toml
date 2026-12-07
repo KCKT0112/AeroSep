@@ -1,0 +1,30 @@
+[package]
+name = "aerosep"
+version = "1.0.0"
+edition = "2021"
+license = "MIT"
+description = "AeroSep: Zero-DLL Pure-Rust 48kHz Dual-Mode Harmonic-Noise Vocal Separator"
+
+[lib]
+name = "aerosep"
+path = "src/lib.rs"
+
+[[bin]]
+name = "aerosep-infer"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1.0"
+clap = { version = "4.5", features = ["derive"] }
+hound = "3.5"
+rayon = "1.10"
+realfft = "3.4"
+rustfft = "6.2"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = true

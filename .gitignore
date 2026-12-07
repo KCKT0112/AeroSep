@@ -1,0 +1,25 @@
+# Rust build artifacts & binaries
+/target/
+*.pdb
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Pretrained weights & audio outputs (distributed separately via GitHub Releases)
+/models/*.aspm
+/models/*.ckpt
+/models/*.onnx
+/models/*.pt
+/samples/
+*.wav
+*.flac
+*.npy
+
+# Python / OS / IDE caches
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
